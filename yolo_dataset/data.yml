@@ -1,0 +1,5 @@
+names: [rocket_soldier, fixed_wing_drone, multi_rotor_drone, truck, fighter_jet, anti_aircraft_gun,
+  tank, helicopter, transport_aircraft, recon_aircraft, bomber, soldier]
+nc: 12
+train: /Users/sakruhnab1/Desktop/yolo/yolo_dataset/train
+val: /Users/sakruhnab1/Desktop/yolo/yolo_dataset/val
